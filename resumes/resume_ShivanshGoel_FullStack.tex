@@ -17,12 +17,15 @@
     BoldFont       = lmroman10-bold.otf,
     ItalicFont     = lmroman10-italic.otf,
     BoldItalicFont = lmroman10-bolditalic.otf,
-    Ligatures      = NoCommon
+    Ligatures      = NoCommon,
+    % Kerning off keeps the text layer clean: with kerning, simple PDF
+    % extractors (and some ATS parsers) split "Full" -> "F ull", "AWS" -> "A WS".
+    Kerning        = Off
   ]
   \usepackage{microtype}
 \fi
 
-\usepackage[a4paper,top=0.55in,bottom=0.5in,left=0.72in,right=0.72in]{geometry}
+\usepackage[a4paper,top=0.48in,bottom=0.42in,left=0.72in,right=0.72in]{geometry}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
 \usepackage{xcolor}
@@ -90,45 +93,56 @@
 \end{center}
 
 \sectiontitle{Professional Summary}
-Fourth-year B.Tech Computer Science student and fresher with a 17-month full-stack internship. Built and shipped six web products using React, Next.js, Node.js, Python, databases, and cloud platforms. Comfortable owning features from interface and API design through testing and deployment.
+Fourth-year B.Tech Computer Science student and fresher with a 17-month full-stack internship. Shipped three Android apps to production on Google Play and four live web products using React, Next.js, Flutter, Node.js, Python, and cloud platforms. Comfortable owning features from interface and API design through testing and deployment.
 
 \sectiontitle{Internship Experience}
 \entry{Full Stack Developer Intern}{December 2023 -- May 2025}{Tedforge Solutions Private Limited}{India}
 \begin{itemize}
-  \item Developed responsive React and Angular features and connected them to Node.js and Express.js REST APIs during a 17-month internship.
-  \item Improved MySQL and MongoDB access on data-heavy screens by removing redundant reads and unnecessary request round trips.
-  \item Reproduced recurring defects, delivered fixes through code review, and worked in an Agile development process.
+  \item Developed responsive React and Angular features backed by Node.js and Express.js REST APIs.
+  \item Improved data-heavy MySQL and MongoDB screens by removing redundant reads and round trips.
+  \item Reproduced recurring defects and shipped fixes through code review in an Agile team.
 \end{itemize}
 
 \sectiontitle{Projects}
 \project{GhostRelay -- Privacy-First Email Aliasing Platform}{Next.js, React 19, Cloudflare Workers, D1, Resend}
 \begin{itemize}
-  \item Built disposable email aliases that route messages without exposing a user's primary inbox; added per-alias controls for disabling spam sources.
-  \item Shipped the frontend, edge API, D1 persistence, and email delivery as one production system at \href{https://ghostrelay.me}{ghostrelay.me}.
+  \item Grew to 180+ users who have created 1,000+ disposable aliases to keep their inbox private.
+  \item Shipped the frontend, edge API, D1 persistence, and email delivery as one system at \href{https://ghostrelay.me}{ghostrelay.me}.
 \end{itemize}
 
-\project{Quizify -- AI-Powered Assessment Platform}{Next.js, Supabase, Redis, Google Gemini, RAG}
+\project{AI Agent Empire -- Idle Tycoon Game}{Flutter, Flame, Riverpod, Play Games Services, Firebase}
 \begin{itemize}
-  \item Built quiz creation, classroom sharing, explanations, and mastery tracking with a Next.js interface and PostgreSQL-backed data layer.
-  \item Kept model calls server-side, grounded generation in uploaded documents, validated structured outputs, and cached repeat requests.
+  \item Live on Google Play with 100+ downloads, Play Games sign-in, and achievements.
+  \item Modelled the economy as pure functions of time; 600+ tests replay weeks of play in milliseconds.
 \end{itemize}
 
-\project{DareStake -- Accountability PWA}{Next.js, TypeScript, Firestore, PWA, Vitest}
+\project{Quizify -- AI-Powered Assessment Platform}{Flutter, Next.js, Supabase, Google Gemini, RAG}
 \begin{itemize}
-  \item Built an installable challenge app with deadline tracking, timezone-safe resolution, and transactional Firestore penalty claims.
-  \item Added automated tests around the money-sensitive claim flow so the same missed commitment cannot be charged twice.
+  \item Live on Google Play (50+ downloads) and the web; turns a topic or uploaded document into a quiz.
+  \item Kept model calls server-side, grounded generation in documents with RAG, and wrote 150+ tests.
+\end{itemize}
+
+\project{FiTrack AI -- Adaptive Fitness Planner}{Flutter, Next.js, Supabase, Google Gemini, Firebase App Check}
+\begin{itemize}
+  \item Merges workouts, nutrition, hydration, and recovery into one AI plan; live on Google Play.
+  \item Preloaded the exercise library for offline use, guarded AI calls with App Check, and wrote 160 tests.
+\end{itemize}
+
+\project{DareStake -- Accountability PWA}{Next.js, TypeScript, Firestore, Vitest}
+\begin{itemize}
+  \item Built transactional penalty claims, with tests ensuring a missed commitment is never charged twice.
 \end{itemize}
 
 \sectiontitle{Education}
-\entry{Bachelor of Technology in Computer Science and Engineering}{2023 -- Present}{COER University, Roorkee}{Fourth-Year Student}
-{\small Relevant Coursework: Data Structures and Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks, Software Engineering.}
+\entry{Bachelor of Technology in Computer Science and Engineering}{2023 -- 2027 (Expected)}{COER University, Roorkee}{Fourth-Year Student}
+{\small Relevant Coursework: Data Structures and Algorithms, OOP, DBMS, Operating Systems, Computer Networks, Software Engineering.}
 
 \sectiontitle{Technical Skills}
-\skillline{Languages}{JavaScript, TypeScript, Python, SQL, HTML5, CSS3}
-\skillline{Frontend}{React, Next.js, Angular, Tailwind CSS, PrimeNG, Material UI}
-\skillline{Backend and Data}{Node.js, Express.js, FastAPI, REST APIs, PostgreSQL, Supabase, MySQL, MongoDB, Redis, Cloudflare D1}
+\skillline{Languages}{JavaScript, TypeScript, Dart, Python, SQL, HTML5, CSS3}
+\skillline{Frontend and Mobile}{React, Next.js, Angular, Flutter, Riverpod, Tailwind CSS, Material UI}
+\skillline{Backend and Data}{Node.js, Express.js, FastAPI, REST APIs, PostgreSQL, Supabase, MySQL, MongoDB, Redis}
 \skillline{Cloud and Tools}{Git, GitHub Actions, CI/CD, Cloudflare Workers, Vercel, Firebase, AWS}
-\skillline{AI Integration}{Google Gemini API, Retrieval-Augmented Generation, Prompt Engineering, Structured Output Validation}
+\skillline{AI Integration}{Google Gemini API, RAG, Prompt Engineering, Structured Output Validation}
 
 \vfill
 
