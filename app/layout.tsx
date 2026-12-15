@@ -24,11 +24,11 @@ const fraunces = Fraunces({
   display: "swap",
 });
 
-// Used for the 0x section markers and other machine-ish labels. Only the
-// weights actually referenced are loaded.
+// Used for the 0x section markers and other machine-ish labels. Loaded as the
+// variable font: Google serves one file for every weight, and listing weights
+// 400 and 500 made both resolve to the same URL, which Turbopack rejects.
 const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
-  weight: ["400", "500"],
   variable: "--font-jetbrains-mono",
   display: "swap",
 });
